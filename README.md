@@ -22,3 +22,8 @@ Ask us questions through the Issues tab.
 ## Learning Goals
 - Learn how to code
 - **Have the best experience (trust me)**
+
+## Meeting Schedule
+| Monday | 7:15 |
+| Tuesday | 3:00 |
+| Thursday | 4:10 |
