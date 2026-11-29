@@ -2,12 +2,12 @@
 
 ## Table of Contents
 
-- [About](## About)
-- [Members](## Members)
-- [Contact](## Contact)
-- [Learning Goals](## Learning Goals)
-- [Tools](## Tools)
-- [Meeting Schedule](## Meeting Schedule)
+- [About](##about)
+- [Members](##members)
+- [Contact](##contact)
+- [Learning Goals](##learning-goals)
+- [Tools](##tools)
+- [Meeting Schedule](##meeting-schedule)
 
 ## About
 
