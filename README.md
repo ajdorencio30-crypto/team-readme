@@ -27,3 +27,10 @@ Ask us questions through the Issues tab.
 - ChatGPT
 - Google
 - Microsoft Word
+
+## Meeting Schedule
+| Monday | 7:15 |
+
+| Tuesday | 3:00 |
+
+| Thursday | 4:10 |
