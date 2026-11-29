@@ -1,4 +1,13 @@
-# Team Name
+# SQUIRRELS
+
+## Table of Contents
+
+- [About](## About)
+- [Members](## Members)
+- [Contact](## Contact)
+- [Learning Goals](## Learning Goals)
+- [Tools](## Tools)
+- [Meeting Schedule](## Meeting Schedule)
 
 ## About
 
